@@ -1,0 +1,6 @@
+- [x] Modify MovieCard.jsx to show "Photo not available" if no poster_path
+- [x] Modify MovieCard.jsx to show "Trailer not available" if no videos
+- [x] Modify SeriesCard.jsx to show "Photo not available" if no poster_path
+- [x] Modify SeriesCard.jsx to show "Trailer not available" if no videos
+- [x] Modify DetailView.jsx to show "Photo not available" if no poster_path
+- [x] Modify DetailView.jsx to show "Trailer not available" if no trailers
